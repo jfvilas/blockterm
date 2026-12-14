@@ -9,7 +9,7 @@
     ],
     "displayName": "Block Terminal",
     "description": "Block-mode terminal for Kwirth extensions: the IBM 3270 and 5250 engines, without DOM, and the screen, font and keyboard that paint them in the front end",
-    "website": "https://github.com/jfvilas/kwirth/tree/master/dces/blockterm",
+    "website": "https://github.com/jfvilas/blockterm",
     "license": "MIT",
     "type": "module",
     "scripts": {

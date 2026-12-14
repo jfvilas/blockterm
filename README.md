@@ -3,7 +3,7 @@
 A **dynamic core extension** (DCE) for [Kwirth](https://kwirthmagnify.dev) that gives other extensions an
 IBM **block-mode terminal**: the engine, with no DOM, and the screen that paints it in the browser.
 
-It is the terminal of the [SDSF](https://github.com/jfvilas/kwirth/tree/master/plugins/sdsf) plugin (a 3270),
+It is the terminal of the [SDSF](https://github.com/jfvilas/sdsf) plugin (a 3270),
 and of WRKACTJOB (a 5250). There is one glass for both, so neither plugin carries its own copy.
 
 ## What it brings
